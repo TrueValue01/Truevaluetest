@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T16:53:54.248684+00:00",
+  "generated_at": "2026-12-20T14:18:51.799803+00:00",
   "note": "Combined Ratio calcolato da SEC XBRL (premi netti/sinistri/G&A/DAC allineati per data). combined_ratio_pct resta null se il calcolo non e' completo o fuori range plausibile — mai un numero parziale o sospetto scritto come buono.",
   "insurance": {
     "PGR": {
